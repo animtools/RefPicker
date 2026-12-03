@@ -61,6 +61,7 @@ RefPicker は、登録したフォルダを**丸ごと索引化**します。あ
 ## ドキュメント
 
 - [QUICKSTART.md](./QUICKSTART.md) — ダウンロードから最初の絞り込みまでの最短手順
+- [ORGANIZE_QUICKSTART.md](./ORGANIZE_QUICKSTART.md) — 整理のクイックスタート。切り抜きをまとめて作り、タグで分け、フィルタボードから呼び出すまで
 - [USER_GUIDE.md](./USER_GUIDE.md) — 使い方の詳細（絞り込み・切り抜き・分類タグ・メジャー・対比表）
 - [ORGANIZING_GUIDE.md](./ORGANIZING_GUIDE.md) — 資料の整理ガイド。資料ごとのタグと分類の付け方の例
 - [SYNC_GUIDE.md](./SYNC_GUIDE.md) — 共有ガイド。資料の配布と受け取り、共同編集
