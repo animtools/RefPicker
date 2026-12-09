@@ -65,6 +65,10 @@ RefPicker は、登録したフォルダを**丸ごと索引化**します。あ
 - [USER_GUIDE.md](./USER_GUIDE.md) — 使い方の詳細（絞り込み・切り抜き・分類タグ・メジャー・対比表）
 - [ORGANIZING_GUIDE.md](./ORGANIZING_GUIDE.md) — 資料の整理ガイド。資料ごとのタグと分類の付け方の例
 - [SYNC_GUIDE.md](./SYNC_GUIDE.md) — 共有ガイド。資料の配布と受け取り、共同編集
+- [DISTRIBUTOR_GUIDE.md](./DISTRIBUTOR_GUIDE.md) — 資料を配る人のガイド。お知らせ・関連・提案・閲覧ページの使いどころ
+- [NOTICE_GUIDE.md](./NOTICE_GUIDE.md) — お知らせガイド。直したことを資料に付けて届ける
+- [PROPOSAL_GUIDE.md](./PROPOSAL_GUIDE.md) — 提案ガイド。受け取る人が作った切り抜きやタグを、配る側の資料に取り込む
+- [VIEWER_GUIDE.md](./VIEWER_GUIDE.md) — 閲覧ページのガイド。RefPicker を入れていない人に、ブラウザで資料を見せる
 - [SUPPORT.md](./SUPPORT.md) — 不具合報告・質問・要望の窓口
 - [CHANGELOG.md](./CHANGELOG.md) — バージョンごとの変更内容
 - [紹介ページ](https://animtools.github.io/RefPicker/landing/)

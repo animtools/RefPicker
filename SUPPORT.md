@@ -24,9 +24,9 @@
 
 ## よくある質問
 
-- **データはどこに保存されますか？** → [USER_GUIDE §10 データの保存場所](./USER_GUIDE.md#10-データの保存場所)
-- **RefPicker を消すには？** → [USER_GUIDE §10.1 RefPicker を消すとき（アンインストール）](./USER_GUIDE.md#101-refpicker-を消すときアンインストール)
+- **データはどこに保存されますか？** → [USER_GUIDE §11 データの保存場所](./USER_GUIDE.md#11-データの保存場所)
+- **RefPicker を消すには？** → [USER_GUIDE §11.1 RefPicker を消すとき（アンインストール）](./USER_GUIDE.md#111-refpicker-を消すときアンインストール)
 - **元の画像ファイルは変更されますか？** → [USER_GUIDE §1.1 設定でルートフォルダを登録する](./USER_GUIDE.md#11-設定でルートフォルダを登録する)
 - **起動時に SmartScreen の警告が出ます** → [QUICKSTART §1 解凍して起動](./QUICKSTART.md#1-解凍して起動)
 
-ほかに困ったときは、[USER_GUIDE §11 よくあるつまずき](./USER_GUIDE.md#11-よくあるつまずきトラブルシュート)と、共有については[共有ガイド §11 うまくいかないとき](./SYNC_GUIDE.md#11-うまくいかないとき)も参照してください。
+ほかに困ったときは、[USER_GUIDE §12 よくあるつまずき](./USER_GUIDE.md#12-よくあるつまずきトラブルシュート)と、共有については[共有ガイド §11 うまくいかないとき](./SYNC_GUIDE.md#11-うまくいかないとき)も参照してください。
