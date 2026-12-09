@@ -14,8 +14,6 @@
 > **共有を始める・共有先を足す・RefPicker 用に書き出すには、スタジオ用のライセンスが必要です**。
 > **共同編集者は例外で、全員にスタジオ用のライセンスが必要です**（§5）。
 > 詳しくは [スタジオ用ライセンスのご案内](https://animtools.github.io/RefPicker/landing/buy/studio.html)。
-
-> 図は Mermaid で描いています。GitHub ではそのまま図になります。VS Code のプレビューで見るときは拡張機能「Markdown Preview Mermaid Support」を入れてください。
 > アプリのスクリーンショットはすべて、デモ用に生成した **架空の設定資料** で撮影しています。
 
 ---
