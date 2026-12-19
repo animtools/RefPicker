@@ -553,7 +553,7 @@
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--ok)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
           データはすべてローカル
         </h3>
-        <p>索引データベース・サムネイル・切り抜きは、あなたの PC のフォルダにのみ保存（デフォルトの保存先は exe と同じフォルダの <code>RefPickerData</code>。設定で変更できます）。クラウドへの自動アップロードは一切ありません。共有は自分で選んだ共有フォルダを経由するだけです。アプリがインターネットに接続するのは<b>ライセンス認証のときだけ</b>で、送るのはライセンスキー・端末 ID・端末名です（資料は含みません）。</p>
+        <p>索引データベース・サムネイル・切り抜きは、あなたの PC のフォルダにのみ保存（既定の保存先は <code>%LOCALAPPDATA%\RefPicker</code>。設定で変更できます）。クラウドへの自動アップロードは一切ありません。共有は自分で選んだ共有フォルダを経由するだけです。アプリがインターネットに接続するのは<b>ライセンス認証のときだけ</b>で、送るのはライセンスキー・端末 ID・端末名です（資料は含みません）。</p>
       </div>
       <div class="trust-card">
         <h3>
@@ -574,8 +574,8 @@
     <div class="spec" style="text-align:left;">
       <table>
         <tr><th>対応 OS</th><td>Windows 10 / 11</td></tr>
-        <tr><th>配布形態</th><td>ポータブル版のみ（ZIP を解凍してフォルダごとコピー。インストール不要）</td></tr>
-        <tr><th>データ保存先</th><td>exe と同じフォルダの <code>RefPickerData</code>（設定で変更可。プロジェクトごとにデータベース・サムネを分離）</td></tr>
+        <tr><th>配布形態</th><td>ZIP（解凍して起動。インストール不要）</td></tr>
+        <tr><th>データ保存先</th><td><code>%LOCALAPPDATA%\RefPicker</code>（設定で変更可。アプリを新しいバージョンに入れ替えてもデータは残る。プロジェクトごとにデータベース・サムネを分離）</td></tr>
         <tr><th>対応ファイル</th><td>画像：PNG / JPEG / GIF / WebP / BMP / TIFF / TGA / PSD / PSB / CLIP STUDIO（.clip）<br />動画：MP4 / M4V / MOV / AVI / MKV / WebM / WMV<br />3D：glb / gltf / fbx / obj / stl / blend など（タイルの中で回して表示できるのは glb / gltf）<br />（フォルダを再帰スキャンして索引化。PDF は対象外）</td></tr>
         <tr><th>技術基盤</th><td>Tauri 2（Rust）+ React — ネイティブ性能と軽量フットプリント</td></tr>
         <tr><th>ネットワーク</th><td>ふだんは不要。同期は共有フォルダ / NAS / クラウド同期フォルダなど任意の経路を利用。ライセンス認証と 30 日ごとの再確認のときだけインターネットが要ります</td></tr>
@@ -669,7 +669,7 @@
       </a>
       <a class="btn btn-ghost" href="#pricing">無料でできることを見る</a>
     </div>
-    <p class="hero-note" style="margin-top:14px;">インストール不要。フォルダごとコピーするだけで動作します</p>
+    <p class="hero-note" style="margin-top:14px;">インストール不要。ZIP を解凍して起動するだけで使えます</p>
   </div>
 </section>
 

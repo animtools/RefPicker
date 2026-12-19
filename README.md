@@ -56,7 +56,8 @@ RefPicker は、登録したフォルダを**丸ごと索引化**します。あ
 - 動作環境: Windows 10 / 11（64bit）。Microsoft Edge WebView2 ランタイム（Windows 11 は標準搭載）。
 - インストール不要です（ZIP を解凍して `RefPicker.exe` を起動）。
 - 未署名のため、初回起動時に SmartScreen の警告が出ることがあります（[QUICKSTART.md](./QUICKSTART.md) 参照）。
-- **新しいバージョンに更新するときは、`RefPicker.exe` だけを上書きしてください。**⚠ **解凍先のフォルダごと消さないでください** — データは exe と同じフォルダの `RefPickerData` に入っています（[QUICKSTART.md](./QUICKSTART.md) 参照）。
+- 新しいバージョンに更新するときは、新しい ZIP を好きな場所に解凍して `RefPicker.exe` を起動してください。今までのデータのまま、続きから使えます。
+- ⚠ 古い RefPicker のフォルダの中に `RefPickerData` があるときは、**そのフォルダを消さないでください** — 前のバージョンのデータが入っています（[QUICKSTART.md](./QUICKSTART.md#1-解凍して起動) 参照）。
 
 ## ドキュメント
 
